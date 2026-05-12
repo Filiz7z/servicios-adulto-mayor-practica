@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nombre": "Control de medicamentos",
+        "categoria": "Salud",
+        "descripcion": "Registro y seguimiento de medicamentos diarios.",
+        "responsable": "Personal de enfermería",
+        "imagen": "salud.png"
+    },
+    {
+        "id": 2,
+        "nombre": "Terapia física",
+        "categoria": "Rehabilitación",
+        "descripcion": "Ejercicios y terapias para mejorar movilidad.",
+        "responsable": "Fisioterapeuta",
+        "imagen": "rehabilitacion.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Alimentación especializada",
+        "categoria": "Nutrición",
+        "descripcion": "Planes alimenticios saludables para adultos mayores.",
+        "responsable": "Nutricionista",
+        "imagen": "nutricion.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Actividades recreativas",
+        "categoria": "Recreación",
+        "descripcion": "Juegos y dinámicas para entretenimiento.",
+        "responsable": "Coordinador recreativo",
+        "imagen": "recreacion.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Atención psicológica",
+        "categoria": "Psicología",
+        "descripcion": "Apoyo emocional y psicológico.",
+        "responsable": "Psicólogo",
+        "imagen": "psicologia.jpg"
+    },
+    {
+        "id": 6,
+        "nombre": "Cuidados médicos",
+        "categoria": "Salud",
+        "descripcion": "Supervisión médica constante.",
+        "responsable": "Doctor general",
+        "imagen": "cuidados.jpg"
+    }
+]

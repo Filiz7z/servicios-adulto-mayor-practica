@@ -1,0 +1,153 @@
+/* ESTILOS GENERALES */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #2e86de;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* BUSCADOR */
+.busqueda {
+    text-align: center;
+    margin: 25px;
+}
+
+#buscador {
+    width: 80%;
+    max-width: 400px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #2e86de;
+    font-size: 16px;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+/* TARJETAS */
+.tarjeta {
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGENES */
+.imagen-servicio {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* CONTENIDO TARJETA */
+.contenido-tarjeta {
+    padding: 20px;
+}
+
+.tarjeta h2 {
+    color: #2e86de;
+}
+
+.categoria {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+/* BOTONES */
+button {
+    background-color: #2e86de;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1b4f72;
+}
+
+/* DETALLE */
+.detalle {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #eef5ff;
+    border-left: 5px solid #2e86de;
+    border-radius: 10px;
+    display: none;
+    animation: aparecer 0.3s ease;
+}
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* PIE DE PAGINA */
+footer {
+    background-color: #2e86de;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+/* MENSAJE SIN RESULTADOS */
+.sin-resultados {
+    text-align: center;
+    font-size: 22px;
+    color: red;
+    grid-column: 1 / -1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    #buscador {
+        width: 95%;
+    }
+
+    .contenedor {
+        grid-template-columns: 1fr;
+    }
+
+}
